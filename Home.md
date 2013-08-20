@@ -1,5 +1,4 @@
-This wiki is specific to the Java-Maven repo
-
-See also the [Readme](https://github.com/NLP2RDF/java-maven#java-maven-implementation-of-nif) or the general Wiki at https://github.com/NLP2RDF/persistence.uni-leipzig.org/wiki
+This wiki is specific to the software produced by the NLP2RDF project.
+Installation and developers notes are kept in the README file: [Readme](https://github.com/NLP2RDF/software#readme)
 
 Please concentrate documentation there.
