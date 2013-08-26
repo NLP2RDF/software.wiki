@@ -72,7 +72,7 @@ sudo a2enmod rewrite
 sudo service apache2 restart
 
 ```
-#### Sample .htaccess
+#### Sample .htaccess (untested)
 ```
 Options -MultiViews
 
