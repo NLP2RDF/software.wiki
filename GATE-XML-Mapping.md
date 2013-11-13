@@ -1,7 +1,14 @@
+This is a step by step tutorial on how to map GATE XML to NIF 2.0
+(Not complete yet and still work in progress)
+***
     <?xml version="1.0" encoding="UTF-8" ?>
+NIF 2.0 assumes Unicode Normal Form C or if necessary NFD, NFKC, NFKD. 
+***
     <GateDocument>
-     
     <!-- The document’s features-->
+Documents in NIF are called "Context" and you have to assign a URI to represent the document.
+This could be: `file:/G:/tmp/example.txt#char=0,` 
+***
      
     <GateDocumentFeatures>
      <Feature>
