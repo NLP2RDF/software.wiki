@@ -65,7 +65,8 @@ Documents in NIF are called "Context" and you have to assign a URI to represent 
      </Annotation>
      </AnnotationSet>
 
-***     
+can be mapped to:
+   
     <file:/G:/tmp/example#char=11,20> rdf:type nif:RFC5147String ;
         nif:beginIndex "11" ;
         nif:endIndex "20" ;
