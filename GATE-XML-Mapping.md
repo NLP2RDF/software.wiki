@@ -33,7 +33,6 @@ Documents in NIF are called "Context" and you have to assign a URI to represent 
         nif:sourceUrl <file:/G:/tmp/example.txt> ;
         nif:isString "A TEENAGER yesterday accused his parents of cruelty by feeding him a daily diet of chips which sent his weight ballooning to 22st at the age of l2." .
 ***
- 
     <!-- The default annotation set -->
     <AnnotationSet>
      <Annotation Type="Date" StartNode="11" EndNode="20">
@@ -67,6 +66,23 @@ Documents in NIF are called "Context" and you have to assign a URI to represent 
      </AnnotationSet>
 
 ***     
+    <file:/G:/tmp/example#char=11,20> rdf:type nif:RFC5147String ;
+        nif:beginIndex "11" ;
+        nif:endIndex "20" ;
+        gate:rule2 "DateOnlyFinal" ;
+        gate:rule1 "GazDateWords" ;
+        gate:kind "date" .
+
+    <file:/G:/tmp/example#char=0,147> rdf:type nif:Sentence .
+
+    <file:/G:/tmp/example#char=146,147> rdf:type nif:RFC5147String ;
+        nif:beginIndex "146" ;
+        nif:endIndex "147" ;
+        gate:kind "internal" . 
+
+    <file:/G:/tmp/example#char=11,20>
+         gate:majorType "date_key" .
+***
     <!-- Named annotation set -->
     <AnnotationSet Name="Original markups" >
      <Annotation Type="paragraph" StartNode="0" EndNode="147">
